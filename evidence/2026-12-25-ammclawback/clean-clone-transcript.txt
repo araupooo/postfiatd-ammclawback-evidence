@@ -1,0 +1,16 @@
+$ git clone pack10 clone-ammclawback
+$ cd clone-ammclawback && git rev-parse HEAD
+b38d709d1725b64e8346919acf280f9eb3a84a45
+$ python3 evidence/2026-12-25-ammclawback/harness/model.py > /tmp/harness-out.json 2>/tmp/harness-err.log; echo exit:$?; cat /tmp/harness-err.log
+exit:0
+HARNESS PASS: 48/48 cases passed
+digest: 15f8a601487d59f256f6a3d4e923a2fd861b18f7cc87a607834de5a0cc573e49
+$ cd ../pack10/evidence/2026-12-25-ammclawback && sha256sum -c MANIFEST.sha256
+REPORT.md: OK
+INDEX.md: OK
+harness/model.py: OK
+scripts/verify-upstream-pin.sh: OK
+logs/harness.json: OK
+logs/harness.log: OK
+clean-clone-transcript.txt: OK
+CLEAN CLONE PASS
