@@ -1,0 +1,249 @@
+{
+  "cases": [
+    {
+      "case": "tx_format_type31_delegatable_required_optional",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "flags_claw_two_assets_value_and_mask",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "feature_ammclawback_off_disabled",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "no_check_extra_features_default_true",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "flag_outside_mask_invalid",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "universal_flag_allowed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "claw_two_flag_allowed_by_mask",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_issuer_equals_holder_malformed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_xrp_asset_malformed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_claw_two_diff_issuers_invalid_flag",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_claw_two_same_issuer_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_asset_issuer_mismatch_malformed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_amount_currency_mismatch_bad_amount",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_amount_issuer_mismatch_bad_amount",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_amount_zero_bad_amount",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_amount_negative_bad_amount",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_no_amount_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_positive_amount_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_order_claw_two_before_issuer_binding",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_order_issuer_binding_before_amount",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_issuer_missing_no_account",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_holder_missing_no_account",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_no_amm_no_amm",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_no_allow_clawback_no_permission",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_no_freeze_no_permission",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_no_freeze_alone_no_permission",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_allow_without_nofreeze_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_order_amm_before_permission",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_missing_amm_internal",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_missing_amm_account_internal",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_rounding_zero_lp_balance",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_rounding_verify_adjust_error_passthrough",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_no_rounding_amm_holds_error_before_zero_lp",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_zero_lp_balance_no_rounding",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_withdraw_all_no_amount",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_withdraw_all_claw_two_assets",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_matching_amount_partial",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_matching_amount_exceeds_lp_claws_all",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_matching_amount_exact_lp_boundary",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_rounding_adjusts_tokens_and_amounts",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_rounding_zero_tokens_invalid",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_withdraw_error_passthrough_sandbox_discarded",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_delete_empty_error_passthrough",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_delete_when_lp_exhausted",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_credit1_error_passthrough_discarded",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_credit2_error_claw_two_discarded",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_missing_amount2_withdraw_internal_discarded",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_success_sandbox_applied",
+      "detail": "ok",
+      "pass": true
+    }
+  ],
+  "digest": "15f8a601487d59f256f6a3d4e923a2fd861b18f7cc87a607834de5a0cc573e49",
+  "overall_pass": true,
+  "passed": 48,
+  "pin": "0085a1ff885d6a446369cf73a4430f75af22be55",
+  "total": 48
+}
